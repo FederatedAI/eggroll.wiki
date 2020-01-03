@@ -3,6 +3,9 @@ eggroll_meta.h2.mv.db is a template file, Just checkout it but do not update it 
 Execute the command in your root project directory:
 > git update-index --assume-unchanged ./data/meta_h2/eggroll_meta.h2.mv.db
 
+Or you want to commit anyway  
+> git update-index --no-assume-unchanged ./data/meta_h2/eggroll_meta.h2.mv.db
+
 ## How to Debug
 ### Run multiple servers in one java process
 **Main class:** com.webank.eggroll.core.Bootstrap  
