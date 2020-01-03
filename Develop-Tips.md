@@ -15,3 +15,6 @@ Or you want to commit anyway
 ### python egg_pair.py
 **Script path:** python/eggroll/roll_pair/egg_pair.py  
 **Parameters:** -s testing -p 20001 -t 20002 -c conf/eggroll.properties
+
+### Execute sql
+java -cp :lib/* com.webank.eggroll.core.util.JdbcTemplate "jdbc:h2:./data/meta_h2/eggroll_meta.h2;AUTO_SERVER=TRUE;MODE=MySQL;DATABASE_TO_LOWER=TRUE;SCHEMA=eggroll_meta;" "select * from server_node"
