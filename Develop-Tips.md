@@ -7,7 +7,7 @@ Execute the command in your root project directory:
 ### Run multiple servers in one java process
 **Main class:** com.webank.eggroll.core.Bootstrap  
 **VM Options:** -cp ./jvm/roll_pair/target/classes:./jvm/core/target/classes:./jvm/roll_pair/target/lib/\*:./jvm/core/target/lib/\* -Dlog4j.configurationFile=./conf/log4j2.properties  
-**Program arguments:** --config conf/eggroll.properties.local --bootstraps com.webank.eggroll.core.resourcemanager.ClusterManagerBootstrap,com.webank.eggroll.core.resourcemanager.NodeManagerBootstrap,com.webank.eggroll.rollpair.RollPairMasterBootstrap -s testing -p 4670  
+**Program arguments:** --config conf/eggroll.properties --bootstraps com.webank.eggroll.core.resourcemanager.ClusterManagerBootstrap,com.webank.eggroll.core.resourcemanager.NodeManagerBootstrap,com.webank.eggroll.rollpair.RollPairMasterBootstrap -s testing -p 4670  
 **Working Directory:** [Your root project directory]
 ### python egg_pair.py
 **Script path:** python/eggroll/roll_pair/egg_pair.py  
