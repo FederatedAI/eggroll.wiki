@@ -10,6 +10,7 @@ Or you want to commit anyway
 ### Run multiple servers in one java process
 **Main class:** com.webank.eggroll.core.Bootstrap  
 **VM Options:** 
+
 for mac/linux os
 > -cp ./jvm/roll_pair/target/classes:./jvm/core/target/classes:./jvm/roll_pair/target/lib/\*:./jvm/core/target/lib/\* -Dlog4j.configurationFile=./conf/log4j2.properties  
 
