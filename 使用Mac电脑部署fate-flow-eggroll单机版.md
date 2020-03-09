@@ -29,6 +29,8 @@ fate_flow_server需要在Mac终端启动，同时fate_flow_client也需要在终
 
    启动成功后看到Running 字样（如图）的时候即为启动成功
 
+   ![image-20200309094217895](/Users/bryce/Library/Application Support/typora-user-images/image-20200309094217895.png)
+
 4. 终端提交任务。打开另一个终端，进入到fate_flow目录中，使用与第三点中相同的env.sh和venv。提交任务即可
 
 5. 由于FATE和eggroll中依赖众多Python package，建议在Mac电脑部署的时候选择conda的venv作为FATE+eggroll的venv，因为FATE依赖gmpy2，使用pip安装会比较麻烦，建议使用conda。
