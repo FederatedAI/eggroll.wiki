@@ -4,7 +4,7 @@
 2. Eggroll FAQ
 
 3. Configurations
-* [eggroll.properties: Eggroll's Main configuration File](../eggroll.properties:-Eggroll's-Main-Configuration-File)
-* RollSite: Configuring Secure Communications
-* RollSite: Configuring Polling Mode
+* [3.1. eggroll.properties: Eggroll's Main configuration File](../eggroll.properties:-Eggroll's-Main-Configuration-File)
+* 3.2. RollSite: Configuring Secure Communications
+* 3.3. RollSite: Configuring Polling Mode
 
