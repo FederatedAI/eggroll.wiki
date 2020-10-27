@@ -9,3 +9,6 @@
 * [3.3. RollSite: Configuring Secure Communications](./RollSite:-Configuring-Secure-Communications)
 * [3.4. RollSite: Configuring Polling Mode](./RollSite:-Configuring-Polling-Mode)
 
+4. Deployment
+* 4.1. Test RollPair Cluster Deployment
+* 4.2. Test RollSite Deployment
