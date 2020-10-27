@@ -53,10 +53,15 @@ The value of each configuration item is in free style. Actual data type will be 
 | 31 | `eggroll.rollsite.polling.concurrency`  | 50  | N  | Number of polling threads | polling mode  |
 | 32 | `eggroll.rollsite.polling.no.data.timeout.sec`  | 300  | N  | Timeout of polling but no data arrives  | polling mode  |
 | 33 | `eggroll.rollsite.polling.exchanger.data.op.timeout.sec`  | 240  | N  | Timeout of offering / polling data to / from q  | polling mode  |
-| 34 | ``  |   |   |   |   |
-| 35 | ``  |   |   |   |   |
-| 36 | ``  |   |   |   |   |
-| 37 | ``  |   |   |   |   |
-| 38 | ``  |   |   |   |   |
+| 34 | `eggroll.rollsite.host`  | 127.0.0.1  | N  | Host of rollsite  |   |
+| 35 | `eggroll.rollsite.port`  | 9370  | N  | Port of rollsite  |   |
+| 36 | `eggroll.rollsite.party.id`  | 10001  | N  | Rollsite party ID of myself  |   |
+| 37 | `eggroll.rollsite.route.table.path`  | conf/route_table.json  | N | file path of route table  |   |
+| 38 | `eggroll.rollsite.route.table.key`  | 123  | N  | Key to verify when updating route table  | overridden in default conf file  |
+| 39 | `eggroll.rollsite.route.table.whitelist`  | 127.0.0.1 | N  | Ip white list seperated by comma where route table update is allowed  |   |
+| 40 | `eggroll.rollsite.jvm.options`  | (N/A) | N  | jvm options used when rollsite starts | overridden in default conf file  |
+| 41 | `eggroll.rollsite.adapter.sendbuf.size`  | 1_048_576  | Batch size when sending data TO ANOTHER SITE / AMONG CLUSTERS |  |   |
+| 42 | `eggroll.rollsite.receive.executor.pool.max.size`  | 5_000 | Max executor size of roll site client |  |   |
+
 
 
