@@ -11,5 +11,5 @@
 * [3.5. RollSite: Configuring Polling Mode](./RollSite:-Configuring-Polling-Mode)
 
 4. Deployment
-* 4.1. Test RollPair Cluster Deployment
-* 4.2. Test RollSite Deployment
+* [4.1. Test RollPair Cluster Deployment](Test-RollPair-Cluster-Deployment)
+* [4.2. Test RollSite Deployment](Test-RollSite-Deployment)
