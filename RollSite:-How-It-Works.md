@@ -8,3 +8,9 @@ Python is used in actual senders and actual receivers. These senders / receivers
 Scala is used in mid-way. A close analogy of RollSite is an application level (layer 7) router.
 
 Following is the interactive details of mid-way service:![RollSite Scala CheatSheet](https://github.com/WeBankFinTech/eggroll/blob/feature-2.3-docs/doc/img/rollsite-scala-cheatsheet.png)
+
+
+In Federated Learning scenario, a party (or site) will send and receive data from / to other parties (or sites). 
+
+Normally, Two-Way mode is recommended. In this mode, a party need to provide and listen to this public port.
+In some specific case where a party (or site) is not allowed or not willing to provide a public port, Polling mode can be used. In Polling mode, data send will act as Two-Way mode. When receiving data, this specific party actively (or site) polls (i.e. fetches) data from another RollSite.
