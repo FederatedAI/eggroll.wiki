@@ -12,5 +12,6 @@ Following is the interactive details of mid-way service:![RollSite Scala CheatSh
 
 In Federated Learning scenario, a party (or site) will send and receive data from / to other parties (or sites). 
 
-Normally, Two-Way mode is recommended. In this mode, a party need to provide and listen to this public port.
-In some specific case where a party (or site) is not allowed or not willing to provide a public port, Polling mode can be used. In Polling mode, data send will act as Two-Way mode. When receiving data, this specific party actively (or site) polls (i.e. fetches) data from another RollSite.
+Normally, *Two-Way mode is recommended*. In this mode, a party need to provide and listen to this public port.
+
+In some specific case where a party (or site) is not allowed or not willing to provide a public port, Polling mode can be used. In Polling mode, data send is the same as Two-Way mode. But when receiving data, this specific party will act as a polling client actively (or site) polls (i.e. fetches) data from another RollSite.
