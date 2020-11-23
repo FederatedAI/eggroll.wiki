@@ -6,3 +6,5 @@ Python is used in actual senders and actual receivers. These senders / receivers
 
 # Scala Code
 Scala is used in mid-way. You can imagine it as a application level (7-layer) router.
+
+Following is the interactive details of mid-way service:![RollSite Scala CheatSheet](https://github.com/WeBankFinTech/eggroll/blob/feature-2.3-docs/doc/img/rollsite-scala-cheatsheet.png)
