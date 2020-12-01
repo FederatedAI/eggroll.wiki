@@ -4,10 +4,12 @@ RollSite is a cross-site communication engine written in python and scala. It us
 ## Python Code
 Python is used in actual senders and actual receivers. These senders / receivers are 'eggs' which also deal with computing / storage tasks.
 
+[![RollSite Python CheatSheet](https://github.com/WeBankFinTech/eggroll/blob/feature-2.3-docs/doc/img/rollsite-python-cheatsheet.png)](https://github.com/WeBankFinTech/eggroll/raw/feature-2.3-docs/doc/img/rollsite-python-cheatsheet.png)
+
 ## Scala Code
 Scala is used in mid-way. A close analogy of RollSite is an application level (layer 7) router.
 
-Following is the interactive details of mid-way service:[![RollSite Scala CheatSheet](https://github.com/WeBankFinTech/eggroll/blob/feature-2.3-docs/doc/img/rollsite-scala-cheatsheet.png)](https://github.com/WeBankFinTech/eggroll/raw/feature-2.3-docs/doc/img/rollsite-scala-cheatsheet.png)
+Following is the interactive details of mid-way scala service:[![RollSite Scala CheatSheet](https://github.com/WeBankFinTech/eggroll/blob/feature-2.3-docs/doc/img/rollsite-scala-cheatsheet.png)](https://github.com/WeBankFinTech/eggroll/raw/feature-2.3-docs/doc/img/rollsite-scala-cheatsheet.png)
 
 
 In Federated Learning scenario, a party (or site) will send and receive data from / to other parties (or sites). 
