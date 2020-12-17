@@ -1,1 +1,1 @@
-Welcome. We are currently adding new documents. Feel free to submit a requirement at [issue](https://github.com/WeBankFinTech/eggroll/issues).
+Welcome. We are currently adding new documents. Feel free to submit a requirement at [issue zone](https://github.com/WeBankFinTech/eggroll/issues).
