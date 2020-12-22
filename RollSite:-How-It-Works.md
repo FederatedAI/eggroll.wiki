@@ -16,4 +16,4 @@ In Federated Learning scenario, a party (or site) will send and receive data fro
 
 Normally, *Two-Way mode is recommended*. In this mode, a party need to provide and listen to a public port.
 
-In some specific case where a party (or site) is not allowed or not willing to provide a public port, Polling mode can be used. In Polling mode, data send is the same as Two-Way mode. But when receiving data, this specific party (or site) will be acting as a polling client which actively polls (i.e. fetches) data from the nearest RollSite.
+In some specific cases where a party (or site) is not allowed or not willing to provide a public port, Polling mode can be used. In Polling mode, the detail of sending data is the same as Two-Way mode. But when receiving data, this specific party (or site) will be acting as a polling client actively polls (i.e. fetches) data from the nearest RollSite.
