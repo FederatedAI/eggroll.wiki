@@ -27,7 +27,7 @@ parameters:
 
 `port` - specifies the port where the corresponding `iperf3-server.sh` runs
 
-`bandwidth` - specifies the bandwidth between the 2 sites
+`bandwidth` - the bandwidth between the 2 sites. This is used by `iperf3` to simulate network speed
 
 ## 3. notes
 
