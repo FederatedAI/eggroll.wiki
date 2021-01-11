@@ -35,14 +35,14 @@ parameters:
 
 3.2. There are 8 tests in the client script:
 
-* a. TCP test at ${bandwidth}(bps) (e.g. at 10m), client to server;
-* b. TCP test at ${bandwidth}(bps) (e.g. at 10m), server to client;
-* c. TCP test at 1mbps, client to server;
-* d. TCP test at 1mbps, server to client;
-* e. TCP test at ${bandwidth}(bps) (e.g. at 10m), 10 parallel connection threads, client to server;
-* f. TCP test at ${bandwidth}(bps) (e.g. at 10m), 10 parallel connection threads, server to client;
-* g. UDP test at ${bandwidth}(bps) (e.g. at 10m), client to server;
-* h. UDP test at ${bandwidth}(bps) (e.g. at 10m), server to client.
+* 1) TCP test at ${bandwidth}(bps) (e.g. at 10m), client to server;
+* 2) TCP test at ${bandwidth}(bps) (e.g. at 10m), server to client;
+* 3) TCP test at 1mbps, client to server;
+* 4) TCP test at 1mbps, server to client;
+* 5) TCP test at ${bandwidth}(bps) (e.g. at 10m), 10 parallel connection threads, client to server;
+* 6) TCP test at ${bandwidth}(bps) (e.g. at 10m), 10 parallel connection threads, server to client;
+* 7) UDP test at ${bandwidth}(bps) (e.g. at 10m), client to server;
+* 8) UDP test at ${bandwidth}(bps) (e.g. at 10m), server to client.
 
 
 Each test takes 10 sec so there is a total of 80 sec required. iperf3 prints certain logs and result on stdout. Via theses logs can we know the actual bandwidth and quality.
