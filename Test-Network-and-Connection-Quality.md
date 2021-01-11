@@ -1,4 +1,4 @@
-Same as other network related applications, the performances of RollSite largely depends on proper configurations. So the actual network and connection quality is a prerequisite to well tune RollSite.
+Same as other network related applications, the performance of RollSite largely depends on proper configurations. To well tune RollSite, the actual network and connection quality measurement is a prerequisite.
 
 We provide 2 scripts to test the network and connection quality. They are iperf3 server and client.
 
@@ -12,7 +12,7 @@ example: `${EGGROLL_HOME}/bin/iperf3-server.sh 9370`
 
 parameters: 
 
-`port` - specifies a port which iperf server binds to and listens on
+`port` - specifies a port which iperf server binds on and listens to
 
 
 ## 2. client
@@ -24,7 +24,9 @@ example: `${EGGROLL_HOME}/bin/iperf3-client.sh 192.168.0.1 9370 50m`
 parameters:
 
 `ip` - specifies the ip address where the corresponding `iperf3-server.sh` runs
+
 `port` - specifies the port where the corresponding `iperf3-server.sh` runs
+
 `bandwidth` - specifies the bandwidth between the 2 sites
 
 ## 3. notes
