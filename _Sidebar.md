@@ -14,3 +14,4 @@
 4. Deployment
 * [4.1. Test RollPair Cluster Deployment](Test-RollPair-Cluster-Deployment)
 * [4.2. Test RollSite Deployment](Test-RollSite-Deployment)
+* [4.3. Test Network and Connection Quality](Test-Network-and-Connection-Quality)
