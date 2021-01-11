@@ -1,4 +1,4 @@
-Same as other network related applications, the performance of RollSite largely depends on proper configurations. To well tune RollSite, the actual network and connection quality measurement is a prerequisite.
+Like other network related applications, the performance of RollSite largely depends on proper configurations. To well tune RollSite, the actual network and connection quality measurement is a prerequisite.
 
 We provided 2 scripts to test the network and connection quality. They both based on `iperf3`, acting as server and client.
 
