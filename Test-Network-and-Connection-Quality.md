@@ -45,4 +45,4 @@ parameters:
 * 8) UDP test at specified bandwidth (bps) (e.g. at 10m), server to client.
 
 
-Each test takes 10 sec, so a total of 80 sec required for all 8 tests to complete. `iperf3` prints certain logs and results on stdout. Via theses logs can we know the actual bandwidth and quality.
+Each test takes 10 sec, so a total of 80 sec required for all 8 tests to complete. `iperf3` prints certain logs and results on stdout. Via these logs can we know the actual bandwidth and quality.
