@@ -1,6 +1,6 @@
 Same as other network related applications, the performance of RollSite largely depends on proper configurations. To well tune RollSite, the actual network and connection quality measurement is a prerequisite.
 
-We provide 2 scripts to test the network and connection quality. They are iperf3 server and client.
+We provided 2 scripts to test the network and connection quality. They both based on `iperf3`, acting as server and client.
 
 `iperf3` is an open source tool to measure IP networks. It can be installed via `apt-get` or `yum` in many Linux distributions and `brew` in Mac. For more information about `iperf3`, please visit [https://iperf.fr/](https://iperf.fr/).
 
