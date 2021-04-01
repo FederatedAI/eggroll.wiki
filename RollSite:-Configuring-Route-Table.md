@@ -87,3 +87,23 @@ Followings are possible keys in site configurations:
 | 3 | is_secure  | boolean    | Whether to use a secure (TLS) client when connecting to this site     | `false`       |
 | 4 | is_polling | boolean    | Whether this is a polling client                                      | `false`       |
 
+### 2.4. Packet to "Myself" - Command to RollSite
+Let's assume RollSite is working for `partyId`=${thisPartyId} and `port`=${thisPort}. One can send a unary call packet with `partyId`=${thisPartyId} and `port`=${thisPort}. In this case, the RollSite will process this command if authentication passes. Followings are possible commands:
+
+| # | command         | meaning         |
+|---|-----------------|-----------------|
+| 1 | get_route_table | get route table |
+| 2 | set_route_table | set route table |
+| 3 | ping            | ping            |
+
+## 3. Q&A
+### 3.1. Can I use different role (service name) in `partyId`=default?
+Yes.
+### 3.2. Json configuration file is old / tedious / error-prone, can Eggroll support other configuration file type?
+Yes. Actually `yaml` is also supported. We will update this document soon.
+### 3.3. Can you explain in more detail about the polling configuration?
+Yes. Please refer to [RollSite: Configuring Polling Mode](./RollSite:-Configuring-Polling-Mode)
+### 3.4. How to test if a route table is ok?
+There is a `ping` operation to test connectivity status. We will make it a convenient tool and release. Stay tuned :)
+### 3.5. How to know "My Party Id" and "My Port"?
+Please check `${EGGROLL_HOME}/conf/eggroll.properties`. "My Party Id"=`eggroll.rollsite.party.id`, "My Port"=`eggroll.rollsite.port`.
