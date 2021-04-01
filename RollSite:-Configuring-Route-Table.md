@@ -80,7 +80,7 @@ Example 3: `partyId`=10003, `role`=service1 -> partyId not found, using default;
 ### 2.3. Configurations of a site
 Use `partyId`=default, `role`=default as an example. Details of this partyId-role pair is an JsonArray, and in this JsonArray are JsonObjects. This is reserved for future features. For now you can use only 1 JsonObject in this JsonArray.
 Followings are possible keys in site configurations:
-| # | name       | value type | meaning                                                               | default value |
+| # |  key name  | value type | meaning                                                               | default value |
 |---|------------|------------|-----------------------------------------------------------------------|---------------|
 | 1 | ip         | string     | ip / hostname                                                         | <N/A>         |
 | 2 | port       | int        | port                                                                  | <N/A>         |
