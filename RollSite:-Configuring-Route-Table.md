@@ -42,3 +42,5 @@ Here is an example route table:
   }
 }
 ```
+
+There are 2 nodes on top level: `route_table` and `permission`. `permission` defines if communications are allowed between 2 sites and it is temporarily deprecated. Discussion below focuses on `route_table` part.
