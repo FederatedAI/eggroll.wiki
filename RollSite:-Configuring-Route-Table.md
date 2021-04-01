@@ -77,7 +77,7 @@ Now that we have found the `partyId`, say `10002`, the next step is to see which
 | 3 | 9999    | not match, using default      | service2            | not found, using default                  | www.example.com:9370 |
 
 
-### 2.3. Configurations of a site
+### 2.3. Configurations Details
 Use `partyId`=default, `role`=default as an example. Details of this partyId-role pair is an JsonArray, and in this JsonArray are JsonObjects. This is reserved for future features. For now you can use only 1 JsonObject in this JsonArray.
 Followings are possible keys in site configurations:
 | # |  key name  | value type | meaning                                                               | default value |
