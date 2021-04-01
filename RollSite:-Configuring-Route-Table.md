@@ -69,4 +69,7 @@ Let's revisit the route table example above. The direct sub-node of `route_table
 Now that we have found the `partyId`, say `10002`, the next step is to see which service (or role in the federated learning context) should the packet be forwarded to. `role` in the protocol is used for this routing decision (well, a legacy name though ..), i.e. the **2nd priority**. The matching principle is exactly the same as `partyId` matching. Let's see some examples.
 
 Example 1: `partyId`=10002, `role`=service1 -> partyId exactly matched 10002; role exactly matched service1 -> routed to `192.168.0.20:9470`.
+
 Example 2: `partyId`=10002, `role`=random_service -> partyId exactly matched 10002; role not found, using default -> routed to `192.168.0.10:9370`.
+
+
