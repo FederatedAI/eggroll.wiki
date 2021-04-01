@@ -102,7 +102,7 @@ Let's assume RollSite is working for `partyId`=${thisPartyId} and `port`=${thisP
 | 3 | ping            | ping            |
 
 ## 3. Q&A
-### 3.1. Can I use different role (service name) in `partyId`=default?
+### 3.1. Can I use multiple roles (service names) in `partyId`=default?
 Yes.
 ### 3.2. Json configuration file is old / tedious / error-prone, can Eggroll support other configuration file type?
 Yes. Actually `yaml` is also supported. We will update this document soon.
