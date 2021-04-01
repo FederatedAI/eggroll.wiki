@@ -3,6 +3,8 @@ Let's rethink how your home router works. When you try to visit an intranet site
 
 RollSite is a layer-7 router-alike application and its routing mechanism works just the same as your home router.
 
+Considering RollSite works like a router, the RollSite network topology is highly flexible. You can config a star / mesh / ring / bus topology as whichever suits your scenario.
+
 
 ## 2. Configurations
 ### 2.1. Example
@@ -80,7 +82,8 @@ Let's see some examples.
 
 
 ### 2.3. Configurations Details
-Use `partyId`=default, `role`=default as an example. Details of this partyId-role pair is an JsonArray, and in this JsonArray are JsonObjects. This is reserved for future features. For now you can use only 1 JsonObject in this JsonArray.
+Use `partyId`=default, `role`=default as an example. Details of this partyId-role pair is an JsonArray, and inside this JsonArray are JsonObjects. This JsonArray is reserved for future features. For now you can use only 1 JsonObject in this JsonArray.
+
 Followings are possible keys in site configurations:
 | # |  key name  | value type | meaning                                                               | default value |
 |---|------------|------------|-----------------------------------------------------------------------|---------------|
@@ -109,3 +112,5 @@ Yes. Please refer to [RollSite: Configuring Polling Mode](./RollSite:-Configurin
 There is a `ping` operation to test connectivity status. We will make it a convenient tool and release. Stay tuned :)
 ### 3.5. How to know "My Party Id" and "My Port"?
 Please check `${EGGROLL_HOME}/conf/eggroll.properties`. "My Party Id"=`eggroll.rollsite.party.id`, "My Port"=`eggroll.rollsite.port`.
+### 3.6. Should I always config a default for partyId / role?
+It depends on *your usage*. For correctness, the defaults are not mandatory. If you are working with only a handful of parties, you can use any topology, e.g. mesh / bus / star. But when you are working with many or unknown number of parties, it is recommended that you configure a star network and taking the advantage of RollSite's *default* mechanism to reduce overall network complexities.
