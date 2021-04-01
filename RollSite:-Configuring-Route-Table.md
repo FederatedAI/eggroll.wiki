@@ -1,7 +1,7 @@
 ## 1. Design Considerations
 Let's rethink how your home router works. When you try to visit an intranet site, say 192.168.0.1, your router probably knows where it is and directs the traffic there; but now you try to visit github, your router has no idea where it is and it forwards those traffic to the default gateway. The story continues and loops until some wise router knows where github is, and finally it transmits those traffic to github.
 
-RollSite is a 7-layer router-alike application and it works just the same as your home router.
+RollSite is a layer-7 router-alike application and it works just the same as your home router.
 
 
 ## 2. Configurations
