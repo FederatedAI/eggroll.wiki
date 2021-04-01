@@ -84,6 +84,6 @@ Followings are possible keys in site configurations:
 |---|------------|------------|-----------------------------------------------------------------------|---------------|
 | 1 | ip         | string     | ip / hostname                                                         | <N/A>         |
 | 2 | port       | int        | port                                                                  | <N/A>         |
-| 3 | is_secure  | boolean    | Whether to use a secure (TLS) connection when connecting to this site | `false`       |
+| 3 | is_secure  | boolean    | Whether to use a secure (TLS) client when connecting to this site     | `false`       |
 | 4 | is_polling | boolean    | Whether this is a polling client                                      | `false`       |
 
