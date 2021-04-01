@@ -60,7 +60,7 @@ Here is an example route table:
 }
 ```
 
-There are 2 nodes on top level: `route_table` and `permission`. `permission` defines if communications are allowed between 2 sites and it is temporarily deprecated. Discussion below focuses on the `route_table` section.
+There are 2 nodes on top level: `route_table` and `permission`. `permission` defines if communications are allowed between 2 sites and it is *temporarily deprecated*. Discussion below focuses on the `route_table` section.
 
 ### 2.2. Routing Explained
 All routing decisions are base on [`dst` of `Metadata` in the proxy protocol](https://github.com/WeBankFinTech/eggroll/blob/e1350a05622e4dc078884a664be7f28681da6d55/proto/core/proxy.proto#L58). `dst` is a [`Topic` message](https://github.com/WeBankFinTech/eggroll/blob/e1350a05622e4dc078884a664be7f28681da6d55/proto/core/proxy.proto#L35). For the routing scenario we are discussing, we can focus on `partyId` and `role`.
