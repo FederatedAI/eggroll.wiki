@@ -35,13 +35,19 @@ Here is an example route table:
       "default": [
         {
           "port": 9370,
-          "ip": "192.168.0.100"
+          "ip": "192.168.0.10"
         }
       ],
       "service1": [
         {
           "port": 9470,
-          "ip": "192.168.0.200"
+          "ip": "192.168.0.20"
+        }
+      ],
+      "service2": [
+        {
+          "port": 9570,
+          "ip": "192.168.0.30"
         }
       ]
     }
@@ -53,9 +59,14 @@ Here is an example route table:
 }
 ```
 
-There are 2 nodes on top level: `route_table` and `permission`. `permission` defines if communications are allowed between 2 sites and it is temporarily deprecated. Discussion below focuses on the `route_table` part.
+There are 2 nodes on top level: `route_table` and `permission`. `permission` defines if communications are allowed between 2 sites and it is temporarily deprecated. Discussion below focuses on the `route_table` section.
 
-2.2. Route Table Explained
+2.2. Routing Explained
 All routing decisions are base on [`dst` of `Metadata` in the proxy protocol](https://github.com/WeBankFinTech/eggroll/blob/e1350a05622e4dc078884a664be7f28681da6d55/proto/core/proxy.proto#L58). `dst` is a [`Topic` message](https://github.com/WeBankFinTech/eggroll/blob/e1350a05622e4dc078884a664be7f28681da6d55/proto/core/proxy.proto#L35). For the routing scenario we are discussing, we can focus on `partyId` and `role`.
 
-Now let's see the above route table example again. The direct sub-node of `route_table` part are `default`, `10001` and `10002`. These are `partyId`s and they are the **1st priority** for routing. Amongst these `partyId`s, RollSite first search for an exact match (192.168.0.1 in your home router), and if there is none, RollSite will use `default` (default gateway in your home router). What if there is neither exact match nor `default`? RollSite throws an error.
+Let's revisit the route table example above. The direct sub-node of `route_table` section are `default`, `10001` and `10002`. These are `partyId`s in the protocol and they are the **1st priority** for routing. Amongst these `partyId`s, RollSite first search for an exact match (192.168.0.1 in your home router), and if there is none, RollSite will use `default` (default gateway in your home router). What if there is neither exact match nor `default`? RollSite reports an error.
+
+Now that we have found the `partyId`, say `10002`, the next step is to see which service (or role in the federated learning context) should the packet be forwarded to. `role` in the protocol is used for this routing decision (well, a legacy name though ..), i.e. the **2nd priority**. The matching principle is exactly the same as `partyId` matching. Let's see some examples.
+
+Example 1: `partyId`=10002, `role`=service1 -> partyId exactly matched 10002; role exactly matched service1 -> routed to `192.168.0.20:9470`.
+Example 2: `partyId`=10002, `role`=random_service -> partyId exactly matched 10002; role not found, using default -> routed to `192.168.0.10:9370`.
