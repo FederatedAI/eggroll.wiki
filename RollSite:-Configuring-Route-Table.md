@@ -67,7 +67,9 @@ All routing decisions are based on [`dst` of `Metadata` in the proxy protocol](h
 
 Let's revisit the route table example above (section 2.1). The direct sub-node of `route_table` section are `default`, `10001` and `10002`. These are `partyId`s in the protocol and they are the **1st priority** for routing. Amongst these `partyId`s, RollSite first search for an exact match (192.168.0.1 in your home router), and if there is none, RollSite will use `default` (default gateway in your home router). What if there is neither exact match nor `default`? RollSite reports an error.
 
-Now that we have found the `partyId`, say `10002`, the next step is to see which service (or role in the federated learning context) should the packet be forwarded to. `role` in the protocol is used for this routing decision (well, a legacy name though ..), i.e. the **2nd priority**. The matching principle is exactly the same as `partyId` matching. Let's see some examples.
+Now that we have found the `partyId`, say `10002`, the next step is to see which service (or role in the federated learning context) should the packet be forwarded to. `role` in the protocol is used for this routing decision (well, a legacy name though ..), i.e. the **2nd priority**. The matching principle here is exactly the same as `partyId` matching (first exact match -> not found then default). 
+
+Let's see some examples.
 
 
 | # | partyId | partyId match? (1st priority) | role (service name) | role (service name) match? (2nd priority) | final route          |
