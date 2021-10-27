@@ -8,11 +8,11 @@ For one site, you need 2 `nghttpx` processes. One to translate outbound HTTP/2 t
 
 ``` bash
 # HTTP/2 -> HTTP/1, i.e. outbound traffic
-# 9471 is the forward proxy port, and 192.168.1.50:9371 is the next hop / next site / local nginx and everything the other end of HTTP/1 route
+# 9471 is the forward proxy port, and 192.168.1.50:9371 is the next hop local nginx or everything the other end of HTTP/1 route
 nghttpx -s -f'0.0.0.0,9471;no-tls' -b'192.168.1.50,9371' -LINFO
 ```
 
-```
+``` bash
 # HTTP/1 -> HTTP/2, i.e. inbound traffic
 # 9371 is the reverse proxy port, and 9370 is the actual RollSite process
 nghttpx -f'0.0.0.0,9371;no-tls' -b'127.0.0.1,9370;;proto=h2' -LINFO
