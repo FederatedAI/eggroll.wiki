@@ -18,7 +18,7 @@ nghttpx -s -f'0.0.0.0,9471;no-tls' -b'192.168.1.50,9371' -LINFO
 nghttpx -f'0.0.0.0,9371;no-tls' -b'127.0.0.1,9370;;proto=h2' -LINFO
 ```
 
-If you want to use HTTPS/1, a few `nghttpx` parameters need to adjust. You can refer to `nghttpx` manual and see or stay tuned.
+If you want to use HTTPS/1, a few `nghttpx` parameters need to adjust. You can refer to the `nghttpx` manual and see or stay tuned.
 
 
 PS: `nghttpx` is not the only HTTP/2 <-> HTTP/1 translator out there. Users can use any tools for this translation. E.g. `envoy` is another good option.
