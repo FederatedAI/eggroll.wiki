@@ -10,6 +10,7 @@
 * [3.3. RollSite: Configuring Route Table](./RollSite:-Configuring-Route-Table)
 * [3.4. RollSite: Configuring Secure Communications](./RollSite:-Configuring-Secure-Communications)
 * [3.5. RollSite: Configuring Polling Mode](./RollSite:-Configuring-Polling-Mode)
+* [3.6. RollSite: Passing Through a HTTP/1 Network](./RollSite:-Passing-Through-a-HTTP-1-Network)
 
 4. Deployment
 * [4.1. Test RollPair Cluster Deployment](Test-RollPair-Cluster-Deployment)
