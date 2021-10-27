@@ -3,7 +3,7 @@ RollSite uses gRPC as its communication library. gRPC is a HTTP/2 based protocol
 We use `nghttpx` to deal with this case. `nghttpx` is a HTTP/2 proxy. It is part of the `nghttp2` tools and you can find it here:
 [https://github.com/nghttp2/nghttp2](https://github.com/nghttp2/nghttp2)
 
-For one site, you need 2 `nghttpx` processes. One to translate outbound HTTP/2 traffics to HTTP/1, the other to translate inbound HTTP/1 traffics to HTTP/2.
+For one site, you need 2 `nghttpx` processes: one to translate outbound HTTP/2 traffics to HTTP/1, the other to translate inbound HTTP/1 traffics to HTTP/2.
 
 
 ``` bash
