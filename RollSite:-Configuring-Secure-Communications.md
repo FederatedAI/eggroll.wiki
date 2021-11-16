@@ -29,29 +29,29 @@ e.g.:
 "default":
 {
   "default":[
-  {
-    "is_secure": true,           # this is the new setting
-    "ip": "exchange.com",
-    "port": 9371
+    {
+      "is_secure": true,           # this is the new setting
+      "ip": "exchange.com",
+      "port": 9371
     }
   ]
 },
 "10001":
 {
   "default":[
-  {
-    "is_secure": true,           # this is the new setting
-    "ip": "10001.com",
-    "port": 9371
+    {
+      "is_secure": true,           # this is the new setting
+      "ip": "10001.com",
+      "port": 9371
     }
   ]
 },
 "10002":
 {
   "default":[
-  {
-    "ip": "10002.com",        # no need to set `"is_secure": true` here. you may explicit sets `"is_secure": false` or omit it.
-    "port": 9370
+    {
+      "ip": "10002.com",        # no need to set `"is_secure": true` here. you may explicit sets `"is_secure": false` or omit it.
+      "port": 9370
     }
   ]
 }
